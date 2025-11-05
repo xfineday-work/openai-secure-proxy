@@ -1,0 +1,3 @@
+google-cloud-secret-manager  # Secret Manager에 접근
+openai                       # OpenAI API 호출
+functions-framework          # Cloud Function 실행 환경
